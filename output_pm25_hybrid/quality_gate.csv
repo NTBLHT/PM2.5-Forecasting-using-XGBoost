@@ -1,0 +1,3 @@
+requirement,actual,passed
+MAE < 5.04,4.7352334673943,TRUE
+RMSE < 8.81,8.7300265141514,TRUE
